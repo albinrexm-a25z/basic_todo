@@ -1,4 +1,34 @@
-.sub-item-link{
+.todo-list{
+  margin-top: 60px;
+  align-items: center;
+  display: flex;
+  
+  flex-direction: column;
+}
+.sub-link{
+  list-style-type: none;
+  border: 1px solid #ccc;
+  padding: 15px;
+  margin-bottom: 20px;
+  margin-right: 45px;
+  background-color: #e8f5e9;
+  border-radius: 15px;
+  max-width: 400px;
+}
+a{
+  text-decoration: none;
+}
+.sub-item-link:link{
   color: pink;
-  visited: blue;
+}
+.sub-item-link:visited{
+  color: brown; 
+}.sub-item-link:hover{
+  color: red;
+}
+.sub-item-link:focus{
+  outline: 2px solid black;
+}
+.sub-item-link:active{
+  color: green;
 }
