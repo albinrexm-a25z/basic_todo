@@ -1,4 +1,58 @@
-.sub-item-link{
+body{
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f7f6;
+  display: flex;
+  justify-content: center;
+ 
+  padding-top: 50px;
+}
+
+.todo-card{
+  background-color: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  padding: 40px;
+  width: 500px;
+  max-width: 600px;
+}
+
+
+
+.inside-box{
+  width: 90%;
+  max-width: 800px;
+  margin: 10px auto;
+ 
+
+  flex-direction: column;
+  align-items: center;
+  display: flex;
+  text-align: center;
+}
+
+.sub-link{
+  list-style-type: none;
+  border: 1px solid #ccc;
+  padding: 15px;
+  margin: 0 auto 20px auto;
+  background-color: #e8f5e9;
+  border-radius: 15px;
+  max-width: 400px;
+}
+a{
+  text-decoration: none;
+}
+.sub-item-link:link{
   color: pink;
-  visited: blue;
+}
+.sub-item-link:visited{
+  color: brown; 
+}.sub-item-link:hover{
+  color: red;
+}
+.sub-item-link:focus{
+  outline: 2px solid black;
+}
+.sub-item-link:active{
+  color: green;
 }
